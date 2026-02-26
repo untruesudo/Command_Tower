@@ -1,0 +1,17 @@
+# Python compilation
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller artifacts
+*.spec
+dist/
+build/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+system_errors.log
+cyber_log.txt
