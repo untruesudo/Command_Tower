@@ -4,11 +4,9 @@ A futuristic, sci-fi inspired system monitor built with Python and PyQt6.
 
 ## Gallery
 
-| Main Command Center Themes|
-| :---: | :---: |
-| ![IMG1](Screenshot1.png) | ![IMG2](Screenshot2.png) ||
-| :---: | :---: |
-| ![IMG3](Screenshot3.png) | ![IMG4](Screenshot4.png) |
+
+![IMG1](Screenshot1.png) ![IMG2](Screenshot2.png)
+![IMG3](Screenshot3.png) ![IMG4](Screenshot4.png) 
 
 
 ## Features
@@ -23,4 +21,5 @@ A futuristic, sci-fi inspired system monitor built with Python and PyQt6.
 1. Install Python 3.10 or higher.
 2. Install dependencies:
    ```bash
+
    pip install -r requirements.txt
