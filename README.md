@@ -1,6 +1,6 @@
 # Command Tower: System Monitor HUD
 
-A futuristic, sci-fi inspired system monitor built with Python and PyQt6.
+A futuristic, sci-fi inspired system monitor built with Python and PyQt6.Built upon SYSMonitor
 
 ## Gallery
 
@@ -23,3 +23,4 @@ A futuristic, sci-fi inspired system monitor built with Python and PyQt6.
    ```bash
 
    pip install -r requirements.txt
+
